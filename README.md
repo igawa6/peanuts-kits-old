@@ -10,8 +10,8 @@
 
 <!-- badges:start -->
 <p align="center">
-  <img alt="games" src="https://img.shields.io/badge/games-198-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-84-F2B705">
+  <img alt="games" src="https://img.shields.io/badge/games-197-1E5B3A">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-85-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -39,7 +39,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 ## Supported games
 
 <!-- games:start -->
-198 games have a kit. Game update is the version of the game the kit is made for, Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
+197 games have a kit. Game update is the version of the game the kit is made for, Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
 
 | Game | Title ID | Game update | Kit | Companion | Brought by |
 |---|---|---|---|---|---|
@@ -194,7 +194,6 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Sea of Stars | `01008C0016544000` | 1.0.45861, 2.0.59001, 3.0.60151 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C0016544000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | SHIN MEGAMI TENSEI V: Vengeance | `010069C01AB82000` | 1.0.3 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010069C01AB82000) | No |  |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | 1.1.0 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC000) | No |  |
-| SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | 1.1.0 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC001) | No |  |
 | SPY×ANYA: Operation Memories | `010089B01AB44000` | 1.0.1 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089B01AB44000) | No | <a href="https://github.com/nomnomab"><img src="https://img.shields.io/badge/nomnomab-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="nomnomab"></a> |
 | Star Ocean The Second Story R | `010065301A2E0000` | 1.1.0 | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010065301A2E0000) | Yes |  |
 | STEINS;GATE RE:BOOT | `01008BC024FDE000` | 1.0.3, 1.0.4 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008BC024FDE000) | No | <a href="https://github.com/skyhong2002"><img src="https://img.shields.io/badge/skyhong2002-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="skyhong2002"></a> |
@@ -305,6 +304,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | ROMANCE OF THE THREE KINGDOMS 8 REMAKE | `0100C2A01A730000` | 1.1.3 |
 | Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | 1.0.8 |
 | Silver Pines | `0100D5B026844000` | 1.0.0 |
+| SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | 1.1.0 |
 | Spiritfarer | `0100BD400DC52000` | 1.14 |
 | SpongeBob SquarePants: Titans of the Tide | `0100A0902789A000` | 1.4.0 |
 | Stardew Valley | `0100E65002BB8000` | 1.6.15.13 |

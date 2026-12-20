@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/catalog.py from catalog/games.tsv and the kits. Edit catalog/games.tsv or a kit, not this page. -->
 
-peanuts-kits releases a build kit for 198 games. Game update shows the versions a kit builds; Kit is the kit's version (the app shows it under Library › Kits); Companion whether the game is in the Eden Duo Companions catalog; Brought by the community members who brought the game to Peanuts Native.
+peanuts-kits releases a build kit for 197 games. Game update shows the versions a kit builds; Kit is the kit's version (the app shows it under Library › Kits); Companion whether the game is in the Eden Duo Companions catalog; Brought by the community members who brought the game to Peanuts Native.
 
 | Game | Title ID | Game update | Kit | Companion | Brought by |
 |---|---|---|---|---|---|
@@ -157,7 +157,6 @@ peanuts-kits releases a build kit for 198 games. Game update shows the versions 
 | Sea of Stars | `01008C0016544000` | 1.0.45861, 2.0.59001, 3.0.60151 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C0016544000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | SHIN MEGAMI TENSEI V: Vengeance | `010069C01AB82000` | 1.0.3 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010069C01AB82000) | No |  |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | 1.1.0 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC000) | No |  |
-| SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | 1.1.0 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005EA01C0FC001) | No |  |
 | SPY×ANYA: Operation Memories | `010089B01AB44000` | 1.0.1 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089B01AB44000) | No | <a href="https://github.com/nomnomab"><img src="https://img.shields.io/badge/nomnomab-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="nomnomab"></a> |
 | Star Ocean The Second Story R | `010065301A2E0000` | 1.1.0 | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010065301A2E0000) | Yes |  |
 | STEINS;GATE RE:BOOT | `01008BC024FDE000` | 1.0.3, 1.0.4 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008BC024FDE000) | No | <a href="https://github.com/skyhong2002"><img src="https://img.shields.io/badge/skyhong2002-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="skyhong2002"></a> |

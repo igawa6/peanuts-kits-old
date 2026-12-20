@@ -1,0 +1,26 @@
+# The official kit list follows the app: catalog/games.tsv must name exactly the games of the app's release list
+# (scripts/check_app_list.py). Runs on every pull request that touches the catalog, on main and daily, so a change on the app side shows up.
+name: App list
+
+on:
+  pull_request:
+    paths: [catalog/**, scripts/check_app_list.py, .github/workflows/app-list.yml]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  app-list:
+    name: App list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check_app_list.py
